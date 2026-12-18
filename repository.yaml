@@ -1,0 +1,4 @@
+# Home Assistant app repository (Supervisor store). Owned by phroph/haos-management.
+name: haos-management apps
+url: https://github.com/phroph/haos-management-app
+maintainer: haos-management
